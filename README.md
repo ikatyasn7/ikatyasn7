@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi there, I'm Ika Tyas Nugroho 
 
-<!--
-**ikatyasn7/ikatyasn7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Final-Year Undergraduate Fashion Design Student** at **Sebelas Maret University (UNS)**  
+Passionate about **Fashion Illustration, Textile Surface Design, & Visual Storytelling**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Portfolio
+**Explore my surface pattern collections, textile motifs, & fashion illustrations on [Behance](https://behance.net/tuzykapiezly)**
+
+### What I'm Currently Working On
+- Designing custom textile motifs, seamless patterns, and print collections
+- Developing my final-year fashion collection and digital lookbook
+- Creating fashion illustrations, flat sketches, and visual campaign reels
+
+#### Design & Creative Tools
+- **Vector & Technical Drawing:** Adobe Illustrator, CorelDRAW
+- **Digital Illustration & Photo Editing:** Adobe Photoshop, ibisPaint X
+- **Layout & Video Content:** Canva, CapCut
+
+#### Let's Connect!
+- Behance: https://behance.net/tuzykapiezly
+- Instagram: @ika_tyasn
+- LinkedIn: https://linkedin.com/in/ikatyasnugroho/
+- Email: tyasnikaa10@student.uns.ac.id
