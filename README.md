@@ -22,3 +22,4 @@ Hi! I'm **Ika Tyas Nugroho**, a final-year undergraduate student majoring in **F
 - **Instagram:** [@ika_tyasn](https://instagram.com)
 - **LinkedIn:** [Ika Tyas Nugroho](https://linkedin.com)
 - **Email:** tyasnikaa10@student.uns.ac.id
+ 
